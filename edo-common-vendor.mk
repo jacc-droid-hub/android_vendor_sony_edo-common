@@ -1901,7 +1901,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libantradio \
     libmiscta \
-    libplatformconfig \
     libta \
     libthermalclient \
     vendor.qti.hardware.fm@1.0 \
